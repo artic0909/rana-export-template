@@ -191,7 +191,7 @@
   align-items: center;
   gap: 50px;
   padding: 50px 20px;
-  background: #f3d9d9;
+  background: #efcfce;
   flex-wrap: wrap;
   text-align: center;
 }
@@ -209,13 +209,13 @@
 .feature-card h3 {
   font-size: 18px;
   font-weight: bold;
-  color: #a14c4c;
+  color: #c57e80;
   margin-bottom: 8px;
 }
 
 .feature-card p {
   font-size: 14px;
-  color: #5c4c4c;
+  color: #846d6d;
   line-height: 1.4;
 }
 
